@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang='pt-BR'>
+<head>
+  <meta charset='UTF-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'/>
+  <title>Café Fazenda do Porto</title>
+  <link rel='stylesheet' href='style.css'>
+</head>
+<body>
+
+  <header class='header'>
+    <div class='logo'>
+      <h1>Café Fazenda do Porto</h1>
+      <p>100% Arábica • Gourmet & Premium</p>
+    </div>
+
+    <button class='cart-btn' onclick='toggleCarrinho()'>
+      🛒 <span id='contador'>0</span>
+    </button>
+  </header>
+
+  <section class='hero'>
+    <div class='hero-content'>
+      <h2>Café de verdade, direto da fazenda para sua casa</h2>
+      <p>Grãos selecionados, torra especial e entrega para todo o Brasil.</p>
+      <a href='#produtos' class='hero-btn'>Ver produtos</a>
+    </div>
+  </section>
+
+  <section id='produtos' class='produtos'>
+    <h2>Nossos Cafés</h2>
+
+    <div class='grid'>
+
+      <div class='card'>
+        <img src='./img/cafe_tradicional.jpeg' alt='Café Tradicional'>
+        <h3>Café Tradicional 500g</h3>
+        <p class='descricao'>Torra tradicional • Moído</p>
+        <div class='preco'>R$ 20,00</div>
+        <button onclick="adicionarCarrinho('Café Tradicional 500g', 20)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+
+      <div class='card'>
+        <img src='./img/cafe_premium.jpeg' alt='Café Premium'>
+        <h3>Café Premium Moído 500g</h3>
+        <p class='descricao'>100% Arábica • Premium</p>
+        <div class='preco'>R$ 35,00</div>
+        <button onclick="adicionarCarrinho('Café Premium Moído 500g', 35)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+
+      <div class='card'>
+        <img src='./img/cafe_grao.jpeg' alt='Café em Grão 250g'>
+        <h3>Café em Grão 250g</h3>
+        <p class='descricao'>Grãos para espresso</p>
+        <div class='preco'>R$ 20,00</div>
+        <button onclick="adicionarCarrinho('Café em Grão 250g', 20)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+
+      <div class='card'>
+        <img src='./img/cafe_grao.jpeg' alt='Café em Grão 500g'>
+        <h3>Café em Grão 500g</h3>
+        <p class='descricao'>Grãos selecionados</p>
+        <div class='preco'>R$ 35,00</div>
+        <button onclick="adicionarCarrinho('Café em Grão 500g', 35)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+
+      <div class='card'>
+        <img src='./img/cafe_grao.jpeg' alt='Café em Grão 1Kg'>
+        <h3>Café em Grão 1Kg</h3>
+        <p class='descricao'>Ideal para cafeterias e consumo intenso</p>
+        <div class='preco'>R$ 70,00</div>
+        <button onclick="adicionarCarrinho('Café em Grão 1Kg', 70)">
+          Adicionar ao carrinho
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <aside id='carrinho' class='carrinho'>
+    <div class='carrinho-header'>
+      <h3>Seu Carrinho</h3>
+      <button onclick='toggleCarrinho()'>✕</button>
+    </div>
+
+    <div id='itens'></div>
+
+    <div class='carrinho-footer'>
+      <h3>Total: R$ <span id='total'>0,00</span></h3>
+
+      <button class='whatsapp-btn' onclick='finalizarPedido()'>
+        Finalizar no WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <footer class='footer'>
+    <h3>Café Fazenda do Porto</h3>
+    <p>📞 WhatsApp: (35) 99189-5553</p>
+    <p>☕ 100% Arábica • Gourmet • Premium</p>
+  </footer>
+
+  <script src='script.js'></script>
+</body>
+</html>
